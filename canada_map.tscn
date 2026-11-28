@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b3mdnh2u56p30"]
+
+[ext_resource type="Texture2D" uid="uid://bhmi3gqxcv0sn" path="res://Map of Canada.svg" id="1_xuhn1"]
+
+[node name="Canada Map" type="Node2D" unique_id=576259481]
+
+[node name="MapOfCanada" type="Sprite2D" parent="." unique_id=1371512610]
+texture = ExtResource("1_xuhn1")
+centered = false
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1998539731]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=2028327369]
+polygon = PackedVector2Array(228, 489, 51, 385, 51, 413, 75, 410, 72, 488, 80, 510, 56, 535, 30, 527, 22, 542, 26, 578, 60, 685, 83, 706, 95, 694, 214, 740, 212, 703, 174, 618)
