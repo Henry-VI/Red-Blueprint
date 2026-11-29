@@ -1,14 +1,100 @@
 [gd_scene format=3 uid="uid://b3mdnh2u56p30"]
 
-[ext_resource type="Texture2D" uid="uid://bhmi3gqxcv0sn" path="res://Map of Canada.svg" id="1_xuhn1"]
+[ext_resource type="Script" uid="uid://ieegscfst38" path="res://canada_map.gd" id="1_haxqh"]
+[ext_resource type="Texture2D" uid="uid://bhmi3gqxcv0sn" path="res://Assets/Map of Canada.svg" id="1_xuhn1"]
+[ext_resource type="Texture2D" uid="uid://suako240upik" path="res://Assets/Provinces/BC.svg" id="3_qkebk"]
+[ext_resource type="FontFile" uid="uid://cg2y1qap7b5eg" path="res://JetBrainsMono[wght].ttf" id="4_yjf1e"]
 
 [node name="Canada Map" type="Node2D" unique_id=576259481]
+script = ExtResource("1_haxqh")
 
 [node name="MapOfCanada" type="Sprite2D" parent="." unique_id=1371512610]
 texture = ExtResource("1_xuhn1")
 centered = false
 
-[node name="Area2D" type="Area2D" parent="." unique_id=1998539731]
+[node name="Nunavut" type="Area2D" parent="." unique_id=127890892]
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=2028327369]
-polygon = PackedVector2Array(228, 489, 51, 385, 51, 413, 75, 410, 72, 488, 80, 510, 56, 535, 30, 527, 22, 542, 26, 578, 60, 685, 83, 706, 95, 694, 214, 740, 212, 703, 174, 618)
+[node name="Nunavut" type="CollisionPolygon2D" parent="Nunavut" unique_id=514290432]
+polygon = PackedVector2Array(300, 297, 288, 326, 336, 399, 351, 404, 361, 420, 425, 445, 417, 535, 492, 539, 515, 482, 532, 476, 538, 457, 554, 450, 582, 468, 779, 435, 777, 393, 764, 321, 605, 238, 577, 213, 595, 18, 547, 18, 491, 77, 349, 155, 384, 214, 396, 252, 381, 314, 330, 299)
+
+[node name="Northwest Territories" type="Area2D" parent="." unique_id=718959391]
+
+[node name="Northwest Territories" type="CollisionPolygon2D" parent="Northwest Territories" unique_id=804656677]
+polygon = PackedVector2Array(186, 250, 199, 242, 246, 252, 242, 261, 260, 251, 266, 284, 278, 269, 273, 287, 299, 293, 289, 231, 318, 181, 356, 206, 394, 247, 378, 309, 323, 295, 299, 294, 286, 328, 337, 404, 361, 426, 422, 447, 414, 534, 291, 511, 219, 484, 188, 470, 190, 448, 169, 440, 173, 426, 167, 406, 163, 402, 168, 388, 171, 350, 166, 337, 182, 316, 173, 311, 184, 290, 167, 279)
+
+[node name="Yukon" type="Area2D" parent="." unique_id=1746277433]
+
+[node name="Yukon" type="CollisionPolygon2D" parent="Yukon" unique_id=1341971773]
+polygon = PackedVector2Array(51, 382, 131, 439, 185, 469, 187, 451, 166, 443, 169, 427, 159, 404, 166, 368, 168, 353, 162, 336, 175, 322, 169, 311, 178, 292, 165, 280, 186, 245, 179, 219, 171, 213, 37, 365)
+
+[node name="Bc" type="Sprite2D" parent="." unique_id=1347861525]
+visible = false
+modulate = Color(2.3757637, 1.3389452, 1.3389452, 1)
+position = Vector2(21.5, 382)
+texture = ExtResource("3_qkebk")
+centered = false
+
+[node name="British Columbia" type="Area2D" parent="." unique_id=44176744]
+
+[node name="British Columbia" type="CollisionPolygon2D" parent="British Columbia" unique_id=1404625293]
+polygon = PackedVector2Array(51, 385, 148, 452, 223, 489, 173, 614, 173, 623, 182, 633, 184, 651, 188, 652, 199, 674, 209, 704, 212, 704, 210, 727, 214, 740, 97, 694, 84, 703, 74, 698, 63, 684, 54, 664, 49, 648, 42, 638, 43, 622, 52, 624, 55, 618, 55, 578, 26, 581, 21, 548, 29, 524, 67, 531, 83, 511, 71, 490, 78, 453, 77, 410, 62, 413, 49, 411)
+
+[node name="Alberta" type="Area2D" parent="." unique_id=668565263]
+
+[node name="Alberta" type="CollisionPolygon2D" parent="Alberta" unique_id=527251124]
+polygon = PackedVector2Array(327, 523, 275, 509, 227, 490, 176, 612, 175, 622, 180, 628, 185, 636, 187, 648, 192, 656, 200, 669, 206, 688, 214, 704, 213, 727, 217, 741, 271, 755, 321, 546)
+
+[node name="Saskatchewan" type="Area2D" parent="." unique_id=848362154]
+
+[node name="Saskatchewan" type="CollisionPolygon2D" parent="Saskatchewan" unique_id=426449017]
+polygon = PackedVector2Array(329, 524, 413, 538, 406, 604, 396, 777, 275, 756, 325, 542)
+
+[node name="Manitoba" type="Area2D" parent="." unique_id=53776435]
+
+[node name="Manitoba" type="CollisionPolygon2D" parent="Manitoba" unique_id=1211274930]
+polygon = PackedVector2Array(415, 539, 490, 542, 497, 568, 511, 569, 521, 606, 539, 600, 559, 607, 506, 678, 487, 696, 487, 781, 398, 777, 409, 591)
+
+[node name="Newfoundland and Labrador" type="Area2D" parent="." unique_id=162436809]
+
+[node name="Newfoundland and Labrador" type="CollisionPolygon2D" parent="Newfoundland and Labrador" unique_id=1465024808]
+polygon = PackedVector2Array(802, 460, 873, 562, 833, 569, 832, 599, 873, 626, 897, 624, 886, 601, 901, 609, 975, 566, 983, 576, 999, 666, 1045, 639, 1056, 653, 1065, 625, 1076, 633, 1091, 629, 1082, 603, 1050, 585, 1004, 596, 1004, 560, 971, 527, 940, 521, 878, 518, 873, 502)
+
+[node name="Nova Scotia" type="Area2D" parent="." unique_id=1191868961]
+
+[node name="Nova Scotia" type="CollisionPolygon2D" parent="Nova Scotia" unique_id=245654474]
+polygon = PackedVector2Array(958, 733, 951, 751, 943, 776, 951, 794, 962, 796, 1008, 723, 1016, 698, 1003, 699, 994, 685, 989, 716, 982, 727)
+
+[node name="Prince Edward Island" type="Area2D" parent="." unique_id=485188973]
+
+[node name="Prince Edward Island" type="CollisionPolygon2D" parent="Prince Edward Island" unique_id=754002849]
+polygon = PackedVector2Array(979, 722, 975, 725, 967, 725, 958, 725, 951, 726, 944, 723, 946, 711, 949, 718, 957, 719, 967, 717, 980, 708, 977, 714, 976, 718)
+
+[node name="New Brunswick" type="Area2D" parent="." unique_id=479497275]
+
+[node name="New Brunswick" type="CollisionPolygon2D" parent="New Brunswick" unique_id=495000118]
+polygon = PackedVector2Array(959, 730, 951, 744, 928, 772, 908, 766, 885, 735, 882, 731, 880, 724, 902, 709, 918, 710, 930, 699, 928, 719)
+
+[node name="Ontario" type="Area2D" parent="." unique_id=1038966762]
+
+[node name="Ontario" type="CollisionPolygon2D" parent="Ontario" unique_id=1803874025]
+polygon = PackedVector2Array(692, 920, 703, 919, 757, 885, 741, 880, 813, 814, 805, 805, 787, 817, 739, 808, 722, 789, 701, 703, 659, 674, 649, 631, 563, 606, 505, 683, 490, 698, 489, 771, 496, 787, 570, 802, 591, 780, 616, 781, 631, 799, 646, 805, 657, 827, 699, 838, 717, 832, 728, 850, 706, 844, 708, 886, 700, 898)
+
+[node name="hoverInfo" type="ColorRect" parent="." unique_id=1655532723]
+offset_right = 250.0
+offset_bottom = 200.0
+mouse_filter = 2
+color = Color(0.11764706, 0.11764706, 0.11764706, 1)
+
+[node name="Label" type="Label" parent="hoverInfo" unique_id=721971116]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("4_yjf1e")
+text = "hiiiiii"
+horizontal_alignment = 1
+
+[connection signal="mouse_entered" from="British Columbia" to="." method="_on_british_columbia_mouse_entered"]
+[connection signal="mouse_exited" from="British Columbia" to="." method="_on_british_columbia_mouse_exited"]

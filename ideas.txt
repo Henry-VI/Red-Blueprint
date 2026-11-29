@@ -1,0 +1,16 @@
+BASIC PLAN
+* resources shown by province? (Minus quebec because in the canon they're anarchist now)
+* start with like two things going on
+* centralize more of the economy for more points but harder
+* every quarter you can adjust things manually
+* if people get too unhappy you lose the divine right of kings (they kill you)
+* good luck!
+
+
+STATS TO TRACK:
+* wage of farmers
+* amount of an item each person wants
+* amount of people there are
+* state approval by region (if this shit drops below like 25% you're cooked)
+* amount of an item you're producing
+* amount an item costs to buy

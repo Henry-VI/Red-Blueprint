@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cjxvscgr4e87m"]
+
+[ext_resource type="Script" uid="uid://ck0fg6phx720f" path="res://sector.gd" id="1_fgfn7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lpsps"]
+custom_solver_bias = 1.0
+size = Vector2(128, 128)
+
+[node name="sector" type="ColorRect" unique_id=1940308760]
+offset_right = 128.0
+offset_bottom = 128.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+script = ExtResource("1_fgfn7")
+
+[node name="ColorRect" type="Area2D" parent="." unique_id=1017722344]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ColorRect" unique_id=746657610]
+position = Vector2(64, 64)
+shape = SubResource("RectangleShape2D_lpsps")
+
+[connection signal="mouse_entered" from="ColorRect" to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="ColorRect" to="." method="_on_mouse_exited"]

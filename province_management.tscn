@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cx8bspq4cyckg"]
+
+[node name="Province management" type="Node2D" unique_id=1872756983]
+
+[node name="Label" type="Label" parent="." unique_id=712437912]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "AAAAAA!
+
+did I scare you? bet I did, heh.."
